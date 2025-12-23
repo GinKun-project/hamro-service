@@ -1,0 +1,19 @@
+.social-login {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-sm);
+}
+
+.social-divider {
+  font-size: 14px;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.social-buttons {
+  display: flex;
+  gap: var(--spacing-md);
+  justify-content: center;
+}
